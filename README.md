@@ -26,3 +26,4 @@
   <img alt="github-snake" src="github-snake.svg" />
 </picture>
 
+<img src="https://github.com/XPPDE/XPPDE/blob/main/1796797348699.jpg"/>
